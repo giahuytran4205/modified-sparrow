@@ -17,7 +17,7 @@ path = "src/bench.rs"
 #jagua-rs = { features = ["spp"], git = "https://github.com/JeroenGar/jagua-rs.git", rev = "b85d9268e46f4273b673325b172caee7b6116583"}
 jagua-rs = { features = ["spp"], path = "./jagua-rs/jagua-rs" }
 rand = "0.9"
-rand_distr = "0.5"
+rand_distr = "0.6"
 svg = "0.18"
 itertools = "0.14"
 log = { version = "0.4", features = ["release_max_level_info"] }
